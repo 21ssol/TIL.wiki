@@ -104,4 +104,32 @@
 * 정보처리기사 자격증 소지자
 * 컴퓨터 공학, 전산학 전공자
 
-### 9. 
+### 9. 테이블링
+#### 자격 요건
+* 백엔드 개발에 대한 이해
+* 클라우드 서비스 사용 경험
+* RDBMS(MySQL) 및 NoSQL 개발 경험
+* HTTP RESTful API 설계 및 서비스 개발 경험
+* 주도적인 프로젝트 진행
+* 자신의 성장과 서비스 개선을 위해 꾸준히 노력하는 분
+* 팀 단위의 협업을 중시하시는 분
+* 학력 및 전공 무관
+#### 우대 사항
+* O2O(Online To Offline) 서비스 개발 경험
+* NodeJS 실무 경험(TypeScript)
+* 마이크로 서비스 기반의 개발 경험
+* 대용량 트래픽 및 데이터를 다뤄 본 경험
+* Mysql, DynamoDB, Redis, MongoDB, MessageQueue등 RDBMS 및 NoSql
+  사용경험
+* 테스트 코드 작성 경험
+* git 협업 및 git flow 사용 경험
+* 도커 사용 경험
+* 푸시 및 메시지 개발 경험
+* 기술도 중요하지만 서비스와 고객을 더 중요하게 여기시는 분
+
+### 10. 한솔인티큐브
+#### 자격 요건
+* 초대졸 이상 (전공무관)
+* Java/JavaScript/HTML/XML/SQL 활용 역량 보유자
+#### 우대 사항
+* X-Internet 활용 역량 보유자 (MiPlatform, Nexacro, WebSquare 등)
